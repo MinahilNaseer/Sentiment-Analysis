@@ -1,0 +1,101 @@
+Intern_ID,Mentor_ID,Feedback_Text,Date,Department,Sentiment_Label
+INT0001,M02,I had an amazing experience learning new skills and working on projects.,2025-06-21,Cybersecurity,Positive
+INT0002,M05,The internship lacked structure and I didn’t learn much.,2025-06-26,Machine Learning,Negative
+INT0003,M04,I had an amazing experience learning new skills and working on projects.,2025-06-28,Machine Learning,Positive
+INT0004,M06,The environment was friendly and helped me grow professionally.,2025-06-01,Web Development,Positive
+INT0005,M03,My mentor was very supportive and guided me throughout the internship.,2025-06-23,Data Analysis,Positive
+INT0006,M04,I had an amazing experience learning new skills and working on projects.,2025-06-27,Marketing,Positive
+INT0007,M02,I had an amazing experience learning new skills and working on projects.,2025-06-16,Cybersecurity,Positive
+INT0008,M04,"I had mixed experiences, some days were productive, others not so much.",2025-06-22,Machine Learning,Neutral
+INT0009,M05,It was a valuable learning journey with great exposure to real-world projects.,2025-06-07,Marketing,Positive
+INT0010,M02,My mentor was very supportive and guided me throughout the internship.,2025-06-06,Web Development,Positive
+INT0011,M05,"I had mixed experiences, some days were productive, others not so much.",2025-06-27,UI/UX,Neutral
+INT0012,M05,It was a valuable learning journey with great exposure to real-world projects.,2025-06-04,UI/UX,Positive
+INT0013,M05,It was a valuable learning journey with great exposure to real-world projects.,2025-06-14,Data Analysis,Positive
+INT0014,M05,The environment was friendly and helped me grow professionally.,2025-06-06,UI/UX,Positive
+INT0015,M01,I learned so much about teamwork and project management.,2025-06-18,Cloud Computing,Positive
+INT0016,M04,My mentor was very supportive and guided me throughout the internship.,2025-06-09,Cybersecurity,Positive
+INT0017,M01,I learned so much about teamwork and project management.,2025-06-28,Cloud Computing,Positive
+INT0018,M02,I had an amazing experience learning new skills and working on projects.,2025-06-10,UI/UX,Positive
+INT0019,M05,The internship lacked structure and I didn’t learn much.,2025-06-16,Machine Learning,Negative
+INT0020,M04,Some tasks were repetitive but overall fine.,2025-06-14,Cybersecurity,Neutral
+INT0021,M02,The environment was friendly and helped me grow professionally.,2025-06-28,UI/UX,Positive
+INT0022,M05,I learned so much about teamwork and project management.,2025-06-04,Cloud Computing,Positive
+INT0023,M04,"The internship was okay, not too challenging but informative.",2025-06-25,Data Science,Neutral
+INT0024,M02,Some tasks were repetitive but overall fine.,2025-06-22,Data Analysis,Neutral
+INT0025,M03,I felt ignored and the project goals were not well-defined.,2025-06-12,Data Analysis,Negative
+INT0026,M03,There was a lack of communication and support during the internship.,2025-06-17,Cybersecurity,Negative
+INT0027,M04,I learned so much about teamwork and project management.,2025-06-09,Data Analysis,Positive
+INT0028,M03,I did not receive proper guidance from my mentor.,2025-06-16,Cybersecurity,Negative
+INT0029,M04,The internship lacked structure and I didn’t learn much.,2025-06-06,Data Analysis,Negative
+INT0030,M04,I learned so much about teamwork and project management.,2025-06-06,Machine Learning,Positive
+INT0031,M03,This internship helped me build confidence and improve my technical skills.,2025-06-29,UI/UX,Positive
+INT0032,M06,Some tasks were repetitive but overall fine.,2025-06-20,Marketing,Neutral
+INT0033,M05,"Communication could be improved, but the content was useful.",2025-06-27,Marketing,Neutral
+INT0034,M03,I learned so much about teamwork and project management.,2025-06-04,Cloud Computing,Positive
+INT0035,M02,"I had mixed experiences, some days were productive, others not so much.",2025-06-29,Marketing,Neutral
+INT0036,M01,"Communication could be improved, but the content was useful.",2025-06-25,Cybersecurity,Neutral
+INT0037,M03,The environment was friendly and helped me grow professionally.,2025-06-20,Cybersecurity,Positive
+INT0038,M03,"I had mixed experiences, some days were productive, others not so much.",2025-07-01,Data Analysis,Neutral
+INT0039,M01,It was a valuable learning journey with great exposure to real-world projects.,2025-06-19,Web Development,Positive
+INT0040,M04,My mentor was very supportive and guided me throughout the internship.,2025-06-11,Web Development,Positive
+INT0041,M02,"Communication could be improved, but the content was useful.",2025-06-23,UI/UX,Neutral
+INT0042,M05,I learned so much about teamwork and project management.,2025-06-20,Web Development,Positive
+INT0043,M01,I learned so much about teamwork and project management.,2025-06-22,Cloud Computing,Positive
+INT0044,M01,This internship helped me build confidence and improve my technical skills.,2025-06-22,Marketing,Positive
+INT0045,M01,This internship helped me build confidence and improve my technical skills.,2025-06-03,Cybersecurity,Positive
+INT0046,M01,It was a valuable learning journey with great exposure to real-world projects.,2025-06-26,Cloud Computing,Positive
+INT0047,M02,This internship helped me build confidence and improve my technical skills.,2025-06-04,Marketing,Positive
+INT0048,M02,The environment was friendly and helped me grow professionally.,2025-06-18,UI/UX,Positive
+INT0049,M02,The internship lacked structure and I didn’t learn much.,2025-06-30,Cloud Computing,Negative
+INT0050,M01,I learned so much about teamwork and project management.,2025-06-29,Data Science,Positive
+INT0051,M04,I had an amazing experience learning new skills and working on projects.,2025-06-10,Data Analysis,Positive
+INT0052,M01,My mentor was very supportive and guided me throughout the internship.,2025-06-30,Cloud Computing,Positive
+INT0053,M01,This internship helped me build confidence and improve my technical skills.,2025-06-22,Machine Learning,Positive
+INT0054,M01,My mentor was very supportive and guided me throughout the internship.,2025-06-11,Cloud Computing,Positive
+INT0055,M04,I felt ignored and the project goals were not well-defined.,2025-06-06,Machine Learning,Negative
+INT0056,M05,The internship lacked structure and I didn’t learn much.,2025-06-02,Marketing,Negative
+INT0057,M03,I did not receive proper guidance from my mentor.,2025-06-19,Marketing,Negative
+INT0058,M06,The workload was unmanageable and unclear.,2025-06-17,Cybersecurity,Negative
+INT0059,M06,"I had mixed experiences, some days were productive, others not so much.",2025-06-17,UI/UX,Neutral
+INT0060,M04,"Communication could be improved, but the content was useful.",2025-06-21,Marketing,Neutral
+INT0061,M04,This internship helped me build confidence and improve my technical skills.,2025-06-06,Cloud Computing,Positive
+INT0062,M05,I learned so much about teamwork and project management.,2025-06-19,Data Analysis,Positive
+INT0063,M05,"Communication could be improved, but the content was useful.",2025-06-20,Cybersecurity,Neutral
+INT0064,M02,"Communication could be improved, but the content was useful.",2025-06-24,Data Analysis,Neutral
+INT0065,M06,My mentor was very supportive and guided me throughout the internship.,2025-06-18,Data Analysis,Positive
+INT0066,M06,There was a lack of communication and support during the internship.,2025-06-12,Cybersecurity,Negative
+INT0067,M04,"I had mixed experiences, some days were productive, others not so much.",2025-06-26,Machine Learning,Neutral
+INT0068,M06,This internship helped me build confidence and improve my technical skills.,2025-07-01,Data Analysis,Positive
+INT0069,M04,I had an amazing experience learning new skills and working on projects.,2025-06-29,Cloud Computing,Positive
+INT0070,M05,The workload was unmanageable and unclear.,2025-06-05,Marketing,Negative
+INT0071,M04,There was a lack of communication and support during the internship.,2025-06-04,Cloud Computing,Negative
+INT0072,M02,The environment was friendly and helped me grow professionally.,2025-06-23,Marketing,Positive
+INT0073,M05,Some tasks were repetitive but overall fine.,2025-06-06,Data Science,Neutral
+INT0074,M04,There was a lack of communication and support during the internship.,2025-06-27,Cybersecurity,Negative
+INT0075,M06,I had an amazing experience learning new skills and working on projects.,2025-06-11,Web Development,Positive
+INT0076,M06,"I expected a bit more practical work, but it was decent overall.",2025-06-15,Cloud Computing,Neutral
+INT0077,M05,I had an amazing experience learning new skills and working on projects.,2025-06-11,Data Analysis,Positive
+INT0078,M05,"Communication could be improved, but the content was useful.",2025-06-10,UI/UX,Neutral
+INT0079,M02,"I had mixed experiences, some days were productive, others not so much.",2025-06-09,Marketing,Neutral
+INT0080,M05,The environment was friendly and helped me grow professionally.,2025-06-07,UI/UX,Positive
+INT0081,M04,I had an amazing experience learning new skills and working on projects.,2025-06-13,Marketing,Positive
+INT0082,M03,I had an amazing experience learning new skills and working on projects.,2025-06-08,Machine Learning,Positive
+INT0083,M03,This internship helped me build confidence and improve my technical skills.,2025-06-03,Cybersecurity,Positive
+INT0084,M06,This internship helped me build confidence and improve my technical skills.,2025-06-17,Data Science,Positive
+INT0085,M02,"Communication could be improved, but the content was useful.",2025-06-11,Data Science,Neutral
+INT0086,M05,I had an amazing experience learning new skills and working on projects.,2025-06-13,Data Analysis,Positive
+INT0087,M05,"Communication could be improved, but the content was useful.",2025-06-10,Data Science,Neutral
+INT0088,M06,It was a valuable learning journey with great exposure to real-world projects.,2025-06-23,Cybersecurity,Positive
+INT0089,M04,My mentor was very supportive and guided me throughout the internship.,2025-06-26,Data Analysis,Positive
+INT0090,M05,The environment was friendly and helped me grow professionally.,2025-06-12,UI/UX,Positive
+INT0091,M01,It was a valuable learning journey with great exposure to real-world projects.,2025-06-26,Data Analysis,Positive
+INT0092,M01,I learned so much about teamwork and project management.,2025-06-19,Data Science,Positive
+INT0093,M02,The internship lacked structure and I didn’t learn much.,2025-06-01,Data Science,Negative
+INT0094,M04,It was a valuable learning journey with great exposure to real-world projects.,2025-06-02,Machine Learning,Positive
+INT0095,M03,My mentor was very supportive and guided me throughout the internship.,2025-06-08,Web Development,Positive
+INT0096,M06,"I had mixed experiences, some days were productive, others not so much.",2025-06-06,Marketing,Neutral
+INT0097,M01,"The internship was okay, not too challenging but informative.",2025-06-26,Cloud Computing,Neutral
+INT0098,M02,I had an amazing experience learning new skills and working on projects.,2025-07-01,Cloud Computing,Positive
+INT0099,M04,"Communication could be improved, but the content was useful.",2025-06-17,Cybersecurity,Neutral
+INT0100,M05,I felt ignored and the project goals were not well-defined.,2025-06-04,Data Science,Negative
